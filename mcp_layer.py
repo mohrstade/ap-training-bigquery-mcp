@@ -1,6 +1,7 @@
 import ibis
 from boring_semantic_layer import MCPSemanticModel, to_semantic_table
 
+# Copy the public data set to your GCP Project
 con = ibis.bigquery.connect(
     project_id= "bigquery-public-data",
     dataset_id= "austin_bikeshare",
