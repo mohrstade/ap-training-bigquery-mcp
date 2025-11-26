@@ -1,0 +1,11 @@
+[project]
+name = "ap-training-bigquery-mcp"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "boring-semantic-layer @ git+https://github.com/boringdata/boring-semantic-layer.git@main",
+    "boring-semantic-layer[fastmcp]>=0.2.0",
+    "ibis-framework[bigquery]>=11.0.0",
+]
